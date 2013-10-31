@@ -1,3 +1,4 @@
 Welcome to the learning-ruby wiki!
 
-[Resources to learn Ruby and Ruby on Rails](https://docs.google.com/spreadsheet/ccc?key=0AuOnr0GHhPj2dEM1cXVtVkxaeFVzb2RqUE5WaTNqNXc&usp=sharing)
+I compiled all the resources I find useful to learn Ruby and Ruby on Rails in a spreadsheet: 
+https://docs.google.com/spreadsheet/ccc?key=0AuOnr0GHhPj2dEM1cXVtVkxaeFVzb2RqUE5WaTNqNXc&usp=sharing
