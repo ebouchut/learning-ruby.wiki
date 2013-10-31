@@ -10,7 +10,7 @@
 
 A reference can be:
 * a _String_
-* everything that is not a `value`
+* everything that is not a _value_
 
 ```ruby
 s1 = 'ABC'
